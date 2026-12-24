@@ -1,0 +1,1416 @@
+channel,device,country,users,buyers,repeat_buyers,orders,paid_orders,revenue_usd
+organic,desktop,United States,25992,402,37,483,449,31141.0
+organic,mobile,United States,17659,277,37,358,330,24796.0
+direct,desktop,United States,16362,240,32,286,261,17383.0
+Невідомо,desktop,United States,12655,237,31,284,265,16890.0
+direct,mobile,United States,11181,182,15,203,181,11583.0
+referral,desktop,United States,10229,179,24,207,185,14723.0
+Невідомо,mobile,United States,8653,156,18,191,180,13493.0
+referral,mobile,United States,7047,125,20,167,138,8392.0
+organic,desktop,India,5485,93,8,105,96,5766.0
+organic,desktop,Canada,4419,64,12,91,83,6059.0
+organic,mobile,India,3828,57,7,69,67,4942.0
+cpc,desktop,United States,3712,71,13,88,82,6834.0
+direct,desktop,India,3577,46,7,57,51,3692.0
+organic,mobile,Canada,3089,55,7,64,62,3904.0
+direct,desktop,Canada,2798,53,7,64,57,5003.0
+Невідомо,desktop,India,2720,38,3,47,44,3471.0
+cpc,mobile,United States,2366,38,3,41,36,2823.0
+direct,mobile,India,2348,30,6,49,34,2479.0
+referral,desktop,India,2208,50,7,61,55,4387.0
+Невідомо,desktop,Canada,2133,39,5,47,46,4377.0
+direct,mobile,Canada,1906,35,8,53,50,3773.0
+organic,desktop,United Kingdom,1894,28,3,35,32,1997.0
+Невідомо,mobile,India,1830,34,3,38,35,3195.0
+referral,desktop,Canada,1741,31,3,37,33,2966.0
+Невідомо,mobile,Canada,1518,30,4,35,31,2245.0
+referral,mobile,India,1488,30,5,36,34,2155.0
+organic,mobile,United Kingdom,1256,19,3,22,21,1270.0
+organic,desktop,France,1194,21,2,23,23,1372.0
+referral,mobile,Canada,1170,26,4,32,30,1612.0
+direct,desktop,United Kingdom,1165,19,2,21,18,1214.0
+organic,desktop,Spain,1088,16,1,17,16,932.0
+organic,desktop,Germany,1024,11,0,11,11,732.0
+organic,tablet,United States,995,5,0,5,4,253.0
+organic,desktop,China,975,11,3,14,13,885.0
+organic,desktop,Taiwan,952,10,0,10,9,259.0
+Невідомо,desktop,United Kingdom,943,18,1,30,29,1935.0
+organic,desktop,Italy,821,9,2,12,11,557.0
+direct,mobile,United Kingdom,791,16,3,21,21,1910.0
+organic,mobile,France,789,10,1,11,11,506.0
+organic,desktop,South Korea,776,9,0,9,7,388.0
+direct,desktop,France,776,14,3,17,16,1171.0
+organic,desktop,Japan,769,14,2,19,17,864.0
+organic,mobile,Germany,767,7,1,8,7,584.0
+cpc,desktop,India,746,9,1,11,11,506.0
+organic,desktop,Singapore,740,10,2,12,10,526.0
+organic,mobile,Spain,735,9,4,13,11,1026.0
+organic,mobile,China,726,8,1,9,8,749.0
+direct,desktop,Spain,716,13,3,30,30,1472.0
+organic,desktop,Netherlands,700,7,2,10,10,775.0
+referral,desktop,United Kingdom,685,8,0,8,7,356.0
+direct,desktop,Germany,684,13,3,17,17,1612.0
+organic,mobile,Taiwan,682,10,3,15,15,757.0
+cpc,desktop,Canada,652,6,0,6,6,662.0
+direct,desktop,Taiwan,646,8,1,9,8,626.0
+Невідомо,mobile,United Kingdom,644,12,1,13,13,1227.0
+organic,desktop,Brazil,619,10,2,12,12,626.0
+direct,tablet,United States,601,11,0,11,11,570.0
+organic,desktop,Turkey,585,6,0,6,6,347.0
+direct,desktop,China,575,5,0,5,3,93.0
+organic,mobile,Italy,566,10,1,12,12,1011.0
+Невідомо,desktop,France,562,13,2,15,15,755.0
+organic,mobile,Japan,550,5,0,5,5,650.0
+organic,mobile,Singapore,548,7,2,15,13,689.0
+organic,desktop,Australia,542,9,0,9,8,231.0
+cpc,mobile,India,537,8,1,9,8,314.0
+Невідомо,desktop,Spain,530,9,4,15,14,396.0
+Невідомо,tablet,United States,528,13,3,16,14,1465.0
+organic,desktop,(not set),522,7,0,7,7,258.0
+organic,mobile,South Korea,519,11,1,12,9,706.0
+organic,desktop,Indonesia,518,3,1,4,3,173.0
+Невідомо,desktop,Taiwan,518,10,1,11,9,561.0
+direct,desktop,Singapore,517,11,3,15,14,600.0
+Невідомо,desktop,Germany,515,10,0,10,9,462.0
+Невідомо,desktop,China,511,13,3,26,24,1172.0
+organic,desktop,Mexico,507,8,1,9,8,566.0
+direct,desktop,Italy,506,6,1,7,6,768.0
+organic,desktop,Poland,506,10,1,11,9,444.0
+direct,mobile,France,494,5,1,6,6,318.0
+referral,mobile,United Kingdom,487,9,0,9,9,541.0
+referral,desktop,France,471,11,3,15,13,1092.0
+direct,desktop,Japan,467,12,1,14,10,899.0
+direct,mobile,Spain,467,6,3,9,9,523.0
+direct,mobile,China,461,4,1,5,5,597.0
+organic,mobile,Netherlands,457,9,0,9,8,496.0
+direct,desktop,South Korea,455,11,1,13,13,734.0
+referral,desktop,Spain,449,12,2,14,14,1171.0
+direct,desktop,Netherlands,441,12,2,14,12,531.0
+direct,mobile,Germany,440,5,2,7,7,288.0
+organic,mobile,Turkey,431,11,0,11,11,1137.0
+referral,desktop,Germany,426,12,2,14,11,762.0
+direct,mobile,Taiwan,410,11,1,13,13,732.0
+Невідомо,desktop,Singapore,399,4,0,4,4,440.0
+referral,desktop,China,398,12,2,15,15,1267.0
+organic,desktop,Russia,396,9,0,9,9,557.0
+cpc,mobile,Canada,391,7,0,7,3,343.0
+Невідомо,desktop,Italy,388,4,0,4,3,116.0
+referral,desktop,Taiwan,386,6,1,7,6,324.0
+Невідомо,desktop,Japan,385,5,1,6,6,576.0
+direct,desktop,Brazil,381,7,1,8,8,568.0
+organic,desktop,Hong Kong,381,8,2,13,12,468.0
+Невідомо,mobile,Spain,379,8,1,9,8,774.0
+organic,mobile,Brazil,379,11,0,11,10,1000.0
+direct,desktop,Turkey,373,5,0,5,5,544.0
+organic,mobile,Poland,373,6,1,8,8,380.0
+Невідомо,mobile,Germany,371,6,0,6,6,303.0
+Невідомо,mobile,France,369,7,0,7,7,208.0
+Невідомо,mobile,China,364,6,1,8,6,517.0
+Невідомо,mobile,Taiwan,361,6,0,6,6,354.0
+organic,mobile,Indonesia,359,6,0,6,6,363.0
+referral,tablet,United States,359,5,0,5,4,233.0
+organic,mobile,Australia,358,6,0,6,6,373.0
+Невідомо,desktop,South Korea,357,3,0,3,2,163.0
+direct,mobile,Italy,354,4,0,4,4,152.0
+direct,mobile,Singapore,354,4,1,6,4,230.0
+direct,desktop,Indonesia,352,4,0,4,4,181.0
+organic,desktop,Ireland,350,7,0,7,7,638.0
+direct,mobile,Japan,348,4,1,5,5,535.0
+organic,mobile,Mexico,347,6,1,8,7,292.0
+referral,desktop,Italy,328,7,2,10,10,719.0
+direct,desktop,Poland,324,6,2,12,6,831.0
+direct,desktop,Australia,318,4,1,6,6,1796.0
+organic,desktop,Switzerland,317,6,1,7,7,477.0
+referral,mobile,Spain,316,4,0,4,2,145.0
+organic,desktop,Malaysia,312,6,2,8,8,495.0
+Невідомо,desktop,Netherlands,310,4,1,5,4,823.0
+direct,desktop,Mexico,309,2,0,2,2,152.0
+organic,mobile,(not set),304,6,1,10,10,593.0
+Невідомо,desktop,Brazil,304,2,0,2,2,103.0
+organic,desktop,Philippines,302,5,1,6,6,412.0
+referral,desktop,Singapore,301,6,0,6,6,516.0
+referral,mobile,France,301,5,0,5,5,289.0
+Невідомо,desktop,Australia,301,7,1,9,9,448.0
+direct,mobile,South Korea,300,3,0,3,3,166.0
+direct,desktop,(not set),300,2,0,2,2,200.0
+organic,desktop,Sweden,298,3,0,3,3,115.0
+referral,mobile,Germany,293,3,0,3,3,170.0
+referral,desktop,South Korea,293,5,0,5,4,536.0
+Невідомо,desktop,Turkey,290,10,0,10,10,790.0
+referral,desktop,Japan,286,7,0,7,7,549.0
+organic,desktop,Israel,284,4,1,5,5,239.0
+Невідомо,mobile,Japan,278,13,0,13,12,624.0
+Невідомо,mobile,Italy,278,5,0,5,5,1419.0
+direct,mobile,Netherlands,278,6,1,8,8,291.0
+Невідомо,desktop,Indonesia,273,3,0,3,3,293.0
+organic,desktop,Pakistan,271,5,0,5,5,244.0
+organic,desktop,Colombia,265,7,0,7,7,331.0
+organic,desktop,Portugal,261,0,0,0,0,0.0
+cpc,desktop,United Kingdom,258,2,1,4,3,102.0
+Невідомо,mobile,South Korea,258,2,0,2,2,227.0
+organic,desktop,Peru,257,4,0,4,4,293.0
+referral,mobile,Taiwan,257,6,0,6,4,319.0
+organic,desktop,Belgium,255,3,0,3,1,17.0
+organic,desktop,Thailand,254,1,0,1,1,231.0
+organic,mobile,Ireland,252,4,1,6,6,438.0
+organic,mobile,Hong Kong,250,1,0,1,1,112.0
+Невідомо,mobile,Singapore,250,2,0,2,2,101.0
+direct,mobile,Turkey,249,5,1,8,7,586.0
+organic,mobile,Russia,247,7,1,10,9,435.0
+referral,mobile,China,247,4,2,6,6,287.0
+direct,mobile,Brazil,245,7,3,10,10,598.0
+referral,desktop,Netherlands,244,3,1,4,3,65.0
+referral,desktop,Turkey,243,5,0,5,5,305.0
+direct,desktop,Russia,240,5,0,5,3,192.0
+referral,mobile,Italy,239,2,0,2,2,106.0
+referral,desktop,Brazil,237,2,0,2,2,80.0
+Невідомо,desktop,Poland,237,4,1,5,4,276.0
+organic,desktop,Ukraine,236,2,0,2,2,513.0
+direct,desktop,Ireland,234,7,0,7,7,687.0
+organic,desktop,Vietnam,234,2,0,2,2,222.0
+Невідомо,desktop,Mexico,233,7,2,16,16,556.0
+organic,mobile,Malaysia,227,3,1,4,3,155.0
+direct,desktop,Hong Kong,223,4,0,4,3,263.0
+Невідомо,desktop,(not set),221,4,1,5,5,129.0
+referral,mobile,South Korea,221,5,0,5,5,384.0
+referral,desktop,Australia,217,6,0,6,5,743.0
+referral,mobile,Singapore,217,5,0,5,4,319.0
+direct,mobile,Poland,216,7,0,7,6,299.0
+direct,mobile,Australia,215,2,0,2,2,61.0
+direct,desktop,Switzerland,214,3,1,4,3,173.0
+referral,mobile,Japan,210,5,2,7,6,293.0
+referral,desktop,Indonesia,210,5,2,7,7,732.0
+Невідомо,mobile,Turkey,208,5,1,6,6,242.0
+referral,desktop,Poland,207,4,0,4,3,295.0
+Невідомо,mobile,Netherlands,207,6,0,6,5,346.0
+organic,mobile,Sweden,205,8,0,8,6,260.0
+organic,tablet,India,203,3,1,4,4,309.0
+direct,mobile,Indonesia,203,2,0,2,1,185.0
+direct,mobile,Mexico,202,1,0,1,1,20.0
+direct,mobile,(not set),197,5,1,6,5,161.0
+organic,mobile,Peru,197,6,1,7,6,249.0
+organic,desktop,Greece,195,1,0,1,1,86.0
+referral,mobile,Netherlands,195,5,0,5,4,266.0
+organic,mobile,Colombia,195,4,1,5,3,252.0
+cpc,desktop,France,194,3,1,4,4,274.0
+direct,desktop,Sweden,194,4,0,4,4,477.0
+Невідомо,desktop,Russia,192,2,0,2,2,79.0
+organic,mobile,Switzerland,192,2,0,2,1,79.0
+Невідомо,mobile,Brazil,191,4,0,4,4,349.0
+organic,mobile,Philippines,191,2,0,2,2,226.0
+organic,mobile,Pakistan,191,3,0,3,2,119.0
+direct,desktop,Colombia,190,3,1,18,18,649.0
+organic,mobile,Israel,189,2,0,2,2,243.0
+Невідомо,mobile,Indonesia,187,0,0,0,0,0.0
+Невідомо,mobile,Poland,187,3,0,3,2,92.0
+referral,desktop,(not set),186,4,0,4,4,141.0
+direct,desktop,Thailand,185,3,1,5,5,991.0
+referral,desktop,Mexico,185,5,1,8,7,426.0
+organic,tablet,Canada,183,4,0,4,4,241.0
+organic,mobile,Thailand,181,5,0,5,4,201.0
+organic,desktop,United Arab Emirates,180,4,0,4,4,360.0
+Невідомо,desktop,Ireland,178,0,0,0,0,0.0
+Невідомо,mobile,Australia,178,3,0,3,3,192.0
+direct,desktop,Israel,178,3,0,3,2,90.0
+Невідомо,desktop,Sweden,176,1,0,1,1,85.0
+cpc,mobile,United Kingdom,176,3,0,3,3,161.0
+direct,desktop,Malaysia,175,2,0,2,2,145.0
+referral,mobile,Turkey,171,4,1,9,9,336.0
+direct,mobile,Hong Kong,169,2,0,2,2,112.0
+direct,desktop,Pakistan,169,1,0,1,1,10.0
+Невідомо,desktop,Hong Kong,168,4,2,8,7,228.0
+direct,desktop,Philippines,166,2,0,2,2,99.0
+Невідомо,mobile,Mexico,164,5,1,6,6,675.0
+direct,desktop,Belgium,163,1,0,1,1,100.0
+direct,tablet,India,161,2,0,2,1,57.0
+direct,mobile,Russia,161,6,0,6,4,435.0
+organic,mobile,Belgium,161,3,1,4,2,71.0
+direct,desktop,Portugal,159,5,0,5,5,600.0
+direct,desktop,Peru,159,2,0,2,0,0.0
+organic,desktop,Denmark,158,2,0,2,2,81.0
+organic,mobile,Vietnam,158,2,0,2,2,214.0
+direct,mobile,Ireland,157,5,0,5,5,319.0
+organic,desktop,Romania,157,1,0,1,1,111.0
+referral,mobile,Mexico,156,1,0,1,1,31.0
+cpc,desktop,China,156,1,0,1,1,19.0
+organic,mobile,Portugal,155,5,1,6,6,359.0
+Невідомо,mobile,(not set),155,2,0,2,2,59.0
+direct,desktop,Vietnam,154,4,1,8,8,571.0
+Невідомо,desktop,Switzerland,154,1,0,1,1,8.0
+organic,desktop,Argentina,154,1,0,1,0,0.0
+cpc,tablet,United States,154,1,0,1,1,76.0
+referral,desktop,Russia,152,1,0,1,1,39.0
+Невідомо,desktop,Malaysia,149,2,0,2,2,464.0
+organic,desktop,Austria,149,3,0,3,3,113.0
+organic,mobile,Greece,147,2,0,2,2,49.0
+referral,mobile,Poland,146,1,0,1,1,53.0
+Невідомо,desktop,Philippines,146,1,0,1,1,48.0
+direct,mobile,Philippines,145,4,0,4,4,273.0
+cpc,desktop,Taiwan,144,2,0,2,2,42.0
+referral,mobile,Brazil,144,4,0,4,3,142.0
+organic,desktop,Czechia,143,3,0,3,2,82.0
+direct,mobile,Switzerland,139,1,0,1,1,79.0
+Невідомо,desktop,Israel,139,3,0,3,3,157.0
+direct,mobile,Malaysia,138,4,2,6,6,487.0
+direct,desktop,Greece,138,1,1,2,2,143.0
+Невідомо,desktop,Portugal,138,2,0,2,2,67.0
+referral,desktop,Hong Kong,137,2,1,4,4,262.0
+organic,mobile,United Arab Emirates,137,1,1,2,2,40.0
+cpc,desktop,Spain,136,3,1,4,4,422.0
+Невідомо,mobile,Russia,136,5,1,6,6,311.0
+referral,desktop,Switzerland,136,1,1,2,2,92.0
+organic,mobile,Ukraine,136,1,0,1,1,19.0
+direct,desktop,Ukraine,135,0,0,0,0,0.0
+referral,desktop,Sweden,135,2,0,2,2,118.0
+direct,mobile,Sweden,134,2,0,2,2,93.0
+referral,mobile,Australia,133,3,0,3,2,37.0
+Невідомо,desktop,Colombia,131,0,0,0,0,0.0
+cpc,desktop,Germany,131,3,0,3,2,50.0
+Невідомо,mobile,Sweden,129,0,0,0,0,0.0
+organic,desktop,Saudi Arabia,127,3,0,3,3,194.0
+referral,desktop,Israel,127,2,1,3,3,82.0
+referral,desktop,Malaysia,126,2,0,2,2,243.0
+organic,mobile,Denmark,125,2,0,2,2,80.0
+referral,mobile,(not set),123,0,0,0,0,0.0
+organic,desktop,Egypt,123,0,0,0,0,0.0
+Невідомо,desktop,Pakistan,122,0,0,0,0,0.0
+referral,mobile,Indonesia,122,2,1,4,4,98.0
+Невідомо,desktop,Peru,119,2,1,4,4,136.0
+Невідомо,mobile,Hong Kong,118,4,1,6,6,262.0
+referral,mobile,Russia,117,2,0,2,2,205.0
+Невідомо,desktop,Thailand,117,1,1,2,2,155.0
+referral,desktop,Peru,115,3,0,3,3,127.0
+cpc,mobile,France,114,1,0,1,1,44.0
+organic,desktop,Bangladesh,114,1,0,1,1,42.0
+direct,mobile,Colombia,114,3,0,3,3,216.0
+referral,desktop,Vietnam,114,1,0,1,1,44.0
+Невідомо,desktop,Vietnam,113,4,1,5,5,177.0
+cpc,mobile,Taiwan,113,1,0,1,1,32.0
+referral,desktop,Philippines,112,2,0,2,2,35.0
+direct,mobile,Thailand,112,3,0,3,3,91.0
+organic,mobile,Czechia,112,4,0,4,3,117.0
+Невідомо,tablet,India,111,4,1,5,5,261.0
+direct,mobile,Israel,111,2,0,2,2,140.0
+cpc,desktop,Italy,111,2,0,2,1,54.0
+cpc,desktop,Singapore,110,1,0,1,1,87.0
+direct,mobile,Portugal,110,2,0,2,2,180.0
+organic,desktop,Chile,109,1,0,1,1,71.0
+Невідомо,mobile,Ireland,109,4,0,4,3,140.0
+Невідомо,mobile,Colombia,109,4,0,4,4,334.0
+cpc,mobile,Spain,109,0,0,0,0,0.0
+referral,desktop,Colombia,109,3,0,3,3,132.0
+direct,mobile,Greece,108,2,1,8,8,585.0
+direct,desktop,United Arab Emirates,108,1,0,1,1,38.0
+referral,desktop,Ireland,108,2,0,2,2,138.0
+cpc,mobile,Germany,106,1,0,1,1,33.0
+referral,desktop,Belgium,104,1,0,1,0,0.0
+direct,desktop,Romania,104,0,0,0,0,0.0
+organic,mobile,Argentina,104,2,0,2,2,106.0
+direct,mobile,Pakistan,104,1,0,1,1,51.0
+referral,desktop,Portugal,104,1,0,1,1,10.0
+organic,mobile,Austria,103,3,0,3,2,53.0
+Невідомо,desktop,Ukraine,103,1,0,1,1,30.0
+Невідомо,mobile,Switzerland,102,1,0,1,1,30.0
+direct,desktop,Czechia,102,1,0,1,1,28.0
+direct,mobile,Belgium,101,2,0,2,2,61.0
+direct,tablet,Canada,101,1,0,1,1,37.0
+cpc,desktop,South Korea,100,0,0,0,0,0.0
+Невідомо,desktop,Belgium,100,2,0,2,2,65.0
+direct,desktop,Argentina,99,0,0,0,0,0.0
+cpc,desktop,Japan,99,0,0,0,0,0.0
+direct,desktop,Denmark,98,1,0,1,1,28.0
+Невідомо,mobile,Pakistan,98,0,0,0,0,0.0
+direct,mobile,Peru,98,2,1,3,3,192.0
+Невідомо,desktop,United Arab Emirates,97,1,0,1,1,98.0
+direct,mobile,Vietnam,97,0,0,0,0,0.0
+organic,mobile,Romania,96,1,0,1,1,144.0
+Невідомо,mobile,Peru,96,1,1,4,4,216.0
+Невідомо,mobile,Malaysia,96,1,1,2,2,406.0
+referral,desktop,Pakistan,95,3,0,3,3,211.0
+Невідомо,mobile,Thailand,94,4,2,6,6,470.0
+organic,desktop,Sri Lanka,94,0,0,0,0,0.0
+organic,desktop,South Africa,93,1,0,1,1,57.0
+Невідомо,mobile,Philippines,91,2,0,2,1,40.0
+Невідомо,desktop,Greece,90,3,0,3,3,92.0
+referral,mobile,Sweden,90,3,0,3,3,108.0
+organic,desktop,Norway,90,1,0,1,1,61.0
+organic,desktop,Finland,90,0,0,0,0,0.0
+organic,tablet,United Kingdom,89,2,1,3,2,67.0
+organic,mobile,Bangladesh,89,1,0,1,1,50.0
+cpc,mobile,China,89,2,0,2,2,116.0
+referral,desktop,Thailand,88,1,0,1,1,44.0
+direct,mobile,Ukraine,88,2,0,2,2,265.0
+Невідомо,desktop,Austria,87,2,0,2,2,132.0
+referral,desktop,Ukraine,87,0,0,0,0,0.0
+Невідомо,tablet,Canada,86,1,0,1,1,10.0
+organic,mobile,Saudi Arabia,86,0,0,0,0,0.0
+referral,tablet,India,86,2,2,7,6,1280.0
+cpc,desktop,Netherlands,86,1,0,1,1,22.0
+direct,mobile,United Arab Emirates,85,1,0,1,0,0.0
+referral,mobile,Hong Kong,85,0,0,0,0,0.0
+Невідомо,mobile,Vietnam,84,1,0,1,1,24.0
+Невідомо,desktop,Romania,84,0,0,0,0,0.0
+Невідомо,mobile,Portugal,84,1,0,1,1,13.0
+referral,mobile,Malaysia,82,0,0,0,0,0.0
+organic,desktop,New Zealand,82,1,1,2,2,109.0
+Невідомо,mobile,Israel,82,0,0,0,0,0.0
+cpc,desktop,Brazil,81,1,0,1,1,58.0
+direct,desktop,Bangladesh,81,2,0,2,2,87.0
+Невідомо,mobile,Greece,81,3,1,6,5,140.0
+organic,desktop,Hungary,80,2,1,3,3,108.0
+direct,desktop,Egypt,79,2,0,2,2,149.0
+referral,mobile,Ireland,79,0,0,0,0,0.0
+direct,mobile,Denmark,78,3,1,4,4,184.0
+organic,mobile,Egypt,78,2,0,2,2,98.0
+direct,desktop,Saudi Arabia,78,2,0,2,2,155.0
+organic,desktop,Nigeria,77,2,0,2,2,125.0
+direct,mobile,Romania,77,2,0,2,2,105.0
+direct,desktop,Austria,77,1,1,4,4,40.0
+referral,mobile,Switzerland,77,1,0,1,1,13.0
+organic,mobile,South Africa,76,0,0,0,0,0.0
+Невідомо,mobile,Belgium,76,1,0,1,1,24.0
+referral,mobile,Belgium,75,1,1,2,2,160.0
+direct,mobile,Czechia,75,0,0,0,0,0.0
+Невідомо,desktop,Czechia,75,3,1,8,8,336.0
+referral,desktop,United Arab Emirates,75,1,1,2,1,60.0
+cpc,mobile,Singapore,75,0,0,0,0,0.0
+referral,mobile,Vietnam,74,1,0,1,1,48.0
+referral,mobile,Philippines,74,2,0,2,2,84.0
+cpc,desktop,(not set),74,0,0,0,0,0.0
+referral,desktop,Denmark,74,1,1,2,2,55.0
+referral,mobile,Israel,73,1,1,2,2,166.0
+organic,mobile,Sri Lanka,73,1,0,1,1,84.0
+direct,desktop,Sri Lanka,73,2,0,2,2,91.0
+referral,desktop,Austria,73,4,1,5,5,140.0
+organic,desktop,Slovakia,73,1,1,4,4,84.0
+direct,desktop,Chile,72,2,1,3,3,194.0
+cpc,mobile,Italy,72,0,0,0,0,0.0
+organic,desktop,Morocco,71,0,0,0,0,0.0
+organic,desktop,Croatia,71,1,0,1,1,18.0
+direct,mobile,Saudi Arabia,71,0,0,0,0,0.0
+Невідомо,desktop,Egypt,71,1,0,1,1,102.0
+direct,desktop,South Africa,71,1,0,1,1,20.0
+cpc,mobile,Japan,71,2,1,4,4,422.0
+Невідомо,mobile,Ukraine,70,1,0,1,1,49.0
+referral,mobile,Thailand,70,1,0,1,1,60.0
+cpc,mobile,Turkey,69,1,0,1,1,24.0
+referral,mobile,Portugal,69,1,0,1,1,90.0
+direct,mobile,Argentina,69,1,0,1,1,39.0
+cpc,desktop,Australia,69,3,0,3,3,224.0
+Невідомо,mobile,United Arab Emirates,69,0,0,0,0,0.0
+Невідомо,desktop,Argentina,68,2,1,4,4,218.0
+cpc,mobile,South Korea,68,1,0,1,1,30.0
+cpc,desktop,Mexico,68,1,0,1,1,76.0
+referral,desktop,Greece,67,2,1,4,4,332.0
+Невідомо,desktop,Sri Lanka,67,0,0,0,0,0.0
+referral,desktop,Argentina,67,0,0,0,0,0.0
+direct,desktop,Finland,67,1,0,1,1,70.0
+cpc,desktop,Poland,67,1,0,1,1,48.0
+referral,mobile,Pakistan,67,5,1,6,6,597.0
+organic,mobile,Finland,67,3,0,3,3,43.0
+referral,mobile,Colombia,67,3,0,3,3,205.0
+Невідомо,desktop,Denmark,67,1,0,1,1,46.0
+referral,mobile,Greece,66,1,0,1,1,101.0
+cpc,mobile,Brazil,66,1,1,2,2,361.0
+referral,mobile,Peru,66,0,0,0,0,0.0
+cpc,desktop,Indonesia,66,0,0,0,0,0.0
+organic,desktop,Lithuania,64,1,0,1,1,30.0
+organic,mobile,Norway,64,1,0,1,0,0.0
+cpc,desktop,Turkey,64,0,0,0,0,0.0
+direct,desktop,New Zealand,61,1,1,2,2,30.0
+organic,mobile,Slovakia,61,0,0,0,0,0.0
+cpc,mobile,Netherlands,60,0,0,0,0,0.0
+organic,mobile,Nigeria,60,1,0,1,1,70.0
+cpc,mobile,Indonesia,60,0,0,0,0,0.0
+direct,mobile,Austria,59,1,0,1,1,45.0
+referral,mobile,Ukraine,59,1,1,3,2,92.0
+organic,mobile,Bulgaria,58,1,0,1,1,72.0
+organic,mobile,Chile,58,2,1,3,3,138.0
+referral,tablet,Canada,58,2,0,2,2,209.0
+organic,desktop,Bulgaria,57,2,0,2,2,134.0
+Невідомо,desktop,Saudi Arabia,56,0,0,0,0,0.0
+direct,desktop,Nigeria,56,0,0,0,0,0.0
+cpc,mobile,Australia,56,2,0,2,2,39.0
+Невідомо,desktop,Chile,56,0,0,0,0,0.0
+Невідомо,mobile,Romania,56,0,0,0,0,0.0
+cpc,desktop,Malaysia,55,3,0,3,3,238.0
+Невідомо,mobile,Denmark,55,1,0,1,1,27.0
+Невідомо,desktop,Bangladesh,54,2,1,3,3,111.0
+organic,mobile,Hungary,54,1,0,1,1,139.0
+direct,desktop,Norway,54,0,0,0,0,0.0
+Невідомо,desktop,Nigeria,53,0,0,0,0,0.0
+cpc,mobile,Mexico,53,0,0,0,0,0.0
+direct,mobile,Bangladesh,53,0,0,0,0,0.0
+organic,desktop,Slovenia,53,1,1,2,2,118.0
+organic,desktop,Serbia,52,2,1,3,3,145.0
+organic,tablet,Spain,52,0,0,0,0,0.0
+Невідомо,desktop,Norway,51,0,0,0,0,0.0
+cpc,desktop,Sweden,50,0,0,0,0,0.0
+organic,mobile,Morocco,50,2,0,2,2,193.0
+cpc,desktop,Philippines,50,0,0,0,0,0.0
+cpc,desktop,Vietnam,50,3,0,3,3,138.0
+referral,desktop,Saudi Arabia,49,2,0,2,1,79.0
+direct,desktop,Morocco,49,1,1,2,2,112.0
+Невідомо,desktop,Hungary,49,0,0,0,0,0.0
+referral,desktop,Romania,49,0,0,0,0,0.0
+direct,mobile,South Africa,49,1,0,1,0,0.0
+cpc,mobile,Sweden,49,0,0,0,0,0.0
+direct,mobile,Finland,49,3,1,4,4,647.0
+cpc,mobile,Poland,48,3,0,3,3,225.0
+direct,desktop,Croatia,48,0,0,0,0,0.0
+organic,mobile,Croatia,48,0,0,0,0,0.0
+direct,desktop,Hungary,48,0,0,0,0,0.0
+referral,desktop,Czechia,48,0,0,0,0,0.0
+Невідомо,desktop,Finland,48,1,0,1,0,0.0
+referral,mobile,Austria,47,2,0,2,1,192.0
+referral,mobile,Czechia,47,1,0,1,1,16.0
+cpc,desktop,Colombia,47,0,0,0,0,0.0
+cpc,desktop,Hong Kong,47,2,0,2,2,70.0
+Невідомо,desktop,South Africa,47,1,0,1,0,0.0
+cpc,desktop,Ireland,47,1,0,1,1,57.0
+direct,mobile,Norway,46,0,0,0,0,0.0
+organic,desktop,Ecuador,46,2,0,2,1,11.0
+Невідомо,mobile,Argentina,46,1,0,1,1,79.0
+referral,desktop,South Africa,46,0,0,0,0,0.0
+referral,desktop,Egypt,46,1,0,1,1,32.0
+referral,mobile,United Arab Emirates,45,1,0,1,1,54.0
+referral,mobile,Argentina,45,0,0,0,0,0.0
+organic,desktop,Dominican Republic,45,2,0,2,2,86.0
+Невідомо,mobile,Czechia,45,1,0,1,1,44.0
+direct,tablet,United Kingdom,45,0,0,0,0,0.0
+cpc,desktop,Russia,45,0,0,0,0,0.0
+referral,desktop,Chile,45,2,0,2,2,56.0
+direct,mobile,Sri Lanka,45,3,0,3,2,112.0
+direct,desktop,Slovakia,45,1,0,1,1,104.0
+Невідомо,desktop,New Zealand,45,0,0,0,0,0.0
+organic,tablet,Germany,44,2,0,2,2,66.0
+referral,tablet,United Kingdom,44,1,0,1,1,63.0
+direct,mobile,Hungary,44,0,0,0,0,0.0
+organic,tablet,China,44,1,1,2,2,76.0
+cpc,mobile,(not set),43,0,0,0,0,0.0
+Невідомо,desktop,Slovakia,43,0,0,0,0,0.0
+cpc,desktop,Switzerland,42,1,0,1,1,47.0
+cpc,desktop,Thailand,42,1,0,1,1,19.0
+organic,mobile,New Zealand,41,0,0,0,0,0.0
+Невідомо,mobile,Bangladesh,41,1,0,1,1,24.0
+direct,mobile,Egypt,41,0,0,0,0,0.0
+Невідомо,mobile,Egypt,41,1,0,1,1,13.0
+Невідомо,desktop,Croatia,40,0,0,0,0,0.0
+direct,mobile,Chile,40,0,0,0,0,0.0
+organic,desktop,Georgia,40,1,1,6,6,122.0
+organic,mobile,Lithuania,40,1,1,2,2,53.0
+Невідомо,desktop,Morocco,40,0,0,0,0,0.0
+Невідомо,mobile,Saudi Arabia,39,1,0,1,1,136.0
+cpc,tablet,India,39,0,0,0,0,0.0
+direct,mobile,New Zealand,39,1,0,1,1,76.0
+referral,desktop,Finland,38,0,0,0,0,0.0
+referral,desktop,Sri Lanka,38,0,0,0,0,0.0
+direct,tablet,France,38,1,0,1,1,22.0
+organic,tablet,Japan,38,1,0,1,1,33.0
+Невідомо,tablet,United Kingdom,38,0,0,0,0,0.0
+cpc,mobile,Hong Kong,38,0,0,0,0,0.0
+direct,desktop,Ecuador,38,0,0,0,0,0.0
+organic,mobile,Ecuador,38,0,0,0,0,0.0
+organic,tablet,Taiwan,37,0,0,0,0,0.0
+organic,desktop,Puerto Rico,37,1,1,2,2,110.0
+cpc,desktop,Peru,36,0,0,0,0,0.0
+direct,desktop,Bulgaria,36,0,0,0,0,0.0
+referral,desktop,Bangladesh,36,1,0,1,1,38.0
+organic,mobile,Slovenia,36,3,2,6,6,302.0
+referral,desktop,Slovakia,36,0,0,0,0,0.0
+referral,desktop,Morocco,36,1,0,1,1,92.0
+cpc,desktop,Ukraine,36,2,0,2,2,126.0
+direct,desktop,Lithuania,36,0,0,0,0,0.0
+Невідомо,mobile,Austria,35,1,0,1,0,0.0
+cpc,desktop,Pakistan,35,0,0,0,0,0.0
+Невідомо,mobile,South Africa,34,0,0,0,0,0.0
+organic,desktop,Belarus,34,0,0,0,0,0.0
+Невідомо,mobile,Bulgaria,34,0,0,0,0,0.0
+organic,mobile,Puerto Rico,34,1,0,1,1,18.0
+Невідомо,mobile,New Zealand,34,0,0,0,0,0.0
+Невідомо,mobile,Finland,34,1,0,1,1,60.0
+referral,mobile,Denmark,34,0,0,0,0,0.0
+cpc,mobile,Malaysia,34,2,0,2,2,110.0
+organic,mobile,Kuwait,34,1,0,1,1,123.0
+organic,tablet,France,34,0,0,0,0,0.0
+Невідомо,mobile,Morocco,34,0,0,0,0,0.0
+direct,mobile,Nigeria,34,1,0,1,1,145.0
+direct,mobile,Croatia,33,0,0,0,0,0.0
+organic,desktop,Iraq,33,0,0,0,0,0.0
+cpc,desktop,Greece,33,1,0,1,1,30.0
+referral,mobile,Egypt,33,1,0,1,1,83.0
+organic,tablet,Singapore,33,0,0,0,0,0.0
+cpc,mobile,Pakistan,33,0,0,0,0,0.0
+Невідомо,mobile,Sri Lanka,33,1,0,1,0,0.0
+cpc,mobile,Ireland,32,0,0,0,0,0.0
+organic,mobile,Kenya,32,2,0,2,2,72.0
+organic,tablet,South Korea,32,0,0,0,0,0.0
+cpc,mobile,Russia,32,1,0,1,1,49.0
+cpc,desktop,Belgium,32,0,0,0,0,0.0
+referral,mobile,Finland,32,0,0,0,0,0.0
+referral,mobile,Romania,32,0,0,0,0,0.0
+referral,desktop,New Zealand,32,1,0,1,1,84.0
+referral,desktop,Nigeria,32,2,0,2,2,111.0
+direct,tablet,Spain,31,2,0,2,2,76.0
+organic,desktop,Algeria,31,1,0,1,0,0.0
+organic,desktop,Kuwait,31,0,0,0,0,0.0
+organic,tablet,Italy,30,1,0,1,1,41.0
+Невідомо,mobile,Norway,30,0,0,0,0,0.0
+Невідомо,mobile,Nigeria,30,0,0,0,0,0.0
+organic,desktop,Kazakhstan,30,0,0,0,0,0.0
+organic,desktop,Estonia,30,0,0,0,0,0.0
+direct,desktop,Slovenia,30,0,0,0,0,0.0
+referral,mobile,Bangladesh,30,0,0,0,0,0.0
+Невідомо,desktop,Bulgaria,30,1,0,1,1,13.0
+Невідомо,desktop,Ecuador,30,1,0,1,1,141.0
+cpc,desktop,Israel,30,0,0,0,0,0.0
+direct,tablet,Germany,30,0,0,0,0,0.0
+referral,mobile,South Africa,29,0,0,0,0,0.0
+referral,mobile,Norway,29,0,0,0,0,0.0
+Невідомо,mobile,Chile,29,0,0,0,0,0.0
+organic,desktop,Latvia,29,0,0,0,0,0.0
+cpc,mobile,Thailand,29,1,0,1,1,47.0
+organic,desktop,Kenya,29,0,0,0,0,0.0
+direct,tablet,Taiwan,29,1,0,1,1,111.0
+referral,mobile,Slovakia,29,1,0,1,1,211.0
+organic,desktop,North Macedonia,28,0,0,0,0,0.0
+cpc,mobile,Portugal,28,1,0,1,1,52.0
+Невідомо,desktop,Iraq,28,2,0,2,2,202.0
+organic,desktop,Costa Rica,28,1,0,1,1,71.0
+organic,desktop,Nepal,28,0,0,0,0,0.0
+referral,mobile,Hungary,28,0,0,0,0,0.0
+referral,desktop,Croatia,28,1,0,1,1,32.0
+cpc,mobile,Colombia,28,1,0,1,1,11.0
+direct,tablet,China,28,0,0,0,0,0.0
+referral,mobile,Saudi Arabia,28,0,0,0,0,0.0
+referral,mobile,Morocco,28,0,0,0,0,0.0
+referral,desktop,Lithuania,28,0,0,0,0,0.0
+organic,tablet,Turkey,27,0,0,0,0,0.0
+cpc,mobile,Switzerland,27,0,0,0,0,0.0
+direct,mobile,Slovakia,27,0,0,0,0,0.0
+organic,desktop,Palestine,27,1,0,1,1,63.0
+organic,desktop,Tunisia,27,2,0,2,2,113.0
+direct,desktop,Serbia,27,0,0,0,0,0.0
+referral,desktop,Bulgaria,27,0,0,0,0,0.0
+cpc,desktop,Denmark,27,1,0,1,1,226.0
+cpc,desktop,Romania,27,0,0,0,0,0.0
+cpc,mobile,Israel,26,0,0,0,0,0.0
+organic,desktop,Lebanon,26,0,0,0,0,0.0
+cpc,desktop,Portugal,26,0,0,0,0,0.0
+Невідомо,mobile,Hungary,26,0,0,0,0,0.0
+organic,mobile,Serbia,26,0,0,0,0,0.0
+direct,desktop,Jordan,25,0,0,0,0,0.0
+referral,mobile,Chile,25,1,0,1,1,40.0
+direct,desktop,Kazakhstan,25,0,0,0,0,0.0
+organic,desktop,Jordan,25,0,0,0,0,0.0
+organic,desktop,Myanmar (Burma),25,0,0,0,0,0.0
+cpc,mobile,Greece,25,1,0,1,1,66.0
+referral,desktop,Hungary,25,1,0,1,1,30.0
+direct,mobile,Morocco,25,1,0,1,1,120.0
+Невідомо,desktop,Slovenia,24,0,0,0,0,0.0
+organic,desktop,Jamaica,24,0,0,0,0,0.0
+direct,mobile,Bulgaria,24,0,0,0,0,0.0
+organic,desktop,Iceland,24,0,0,0,0,0.0
+Невідомо,desktop,Jordan,24,0,0,0,0,0.0
+organic,desktop,Cambodia,24,0,0,0,0,0.0
+cpc,desktop,Austria,24,0,0,0,0,0.0
+organic,mobile,Kazakhstan,23,1,0,1,1,131.0
+organic,mobile,Algeria,23,0,0,0,0,0.0
+direct,tablet,Australia,23,0,0,0,0,0.0
+Невідомо,desktop,Lithuania,23,0,0,0,0,0.0
+organic,desktop,Uruguay,23,0,0,0,0,0.0
+cpc,desktop,United Arab Emirates,23,0,0,0,0,0.0
+cpc,tablet,Canada,23,1,0,1,0,0.0
+cpc,desktop,Egypt,23,1,0,1,1,16.0
+organic,desktop,Guatemala,23,0,0,0,0,0.0
+direct,mobile,Algeria,23,2,0,2,1,21.0
+cpc,mobile,Peru,23,0,0,0,0,0.0
+Невідомо,tablet,China,23,0,0,0,0,0.0
+referral,desktop,Ecuador,23,0,0,0,0,0.0
+organic,tablet,Australia,22,0,0,0,0,0.0
+Невідомо,desktop,Kenya,22,1,0,1,1,48.0
+direct,mobile,Iraq,22,0,0,0,0,0.0
+direct,mobile,Slovenia,22,2,0,2,2,123.0
+organic,mobile,Costa Rica,22,1,0,1,1,128.0
+direct,mobile,Puerto Rico,22,0,0,0,0,0.0
+direct,desktop,Kenya,22,0,0,0,0,0.0
+direct,desktop,Puerto Rico,22,1,0,1,1,48.0
+organic,mobile,North Macedonia,21,0,0,0,0,0.0
+organic,mobile,Azerbaijan,21,0,0,0,0,0.0
+referral,mobile,Croatia,21,0,0,0,0,0.0
+organic,desktop,Venezuela,21,0,0,0,0,0.0
+organic,tablet,Poland,21,0,0,0,0,0.0
+direct,desktop,Iraq,21,2,1,3,1,183.0
+cpc,mobile,Vietnam,21,0,0,0,0,0.0
+Невідомо,mobile,Serbia,21,0,0,0,0,0.0
+direct,mobile,Serbia,21,0,0,0,0,0.0
+cpc,desktop,Saudi Arabia,20,1,0,1,1,54.0
+referral,mobile,Nigeria,20,1,0,1,1,176.0
+direct,tablet,Singapore,20,0,0,0,0,0.0
+Невідомо,desktop,Kazakhstan,20,1,0,1,1,90.0
+direct,desktop,Kuwait,20,0,0,0,0,0.0
+referral,desktop,Norway,20,0,0,0,0,0.0
+cpc,mobile,Czechia,20,0,0,0,0,0.0
+direct,desktop,Dominican Republic,20,0,0,0,0,0.0
+Невідомо,mobile,Slovakia,20,0,0,0,0,0.0
+organic,desktop,Qatar,20,0,0,0,0,0.0
+organic,tablet,Indonesia,20,0,0,0,0,0.0
+cpc,desktop,Argentina,20,1,0,1,1,13.0
+cpc,mobile,Ukraine,20,0,0,0,0,0.0
+direct,desktop,Cyprus,19,1,0,1,1,89.0
+Невідомо,desktop,Serbia,19,0,0,0,0,0.0
+direct,tablet,Netherlands,19,0,0,0,0,0.0
+organic,tablet,Mexico,19,1,0,1,0,0.0
+organic,desktop,Azerbaijan,19,0,0,0,0,0.0
+organic,desktop,Oman,19,0,0,0,0,0.0
+organic,desktop,Malta,19,1,1,2,2,517.0
+Невідомо,tablet,Spain,19,2,0,2,2,99.0
+cpc,mobile,Denmark,19,0,0,0,0,0.0
+Невідомо,tablet,Italy,19,0,0,0,0,0.0
+Невідомо,desktop,Tunisia,19,0,0,0,0,0.0
+cpc,desktop,Czechia,19,1,0,1,1,50.0
+organic,tablet,Brazil,19,0,0,0,0,0.0
+Невідомо,mobile,Slovenia,19,0,0,0,0,0.0
+direct,mobile,Kenya,19,0,0,0,0,0.0
+referral,desktop,Serbia,19,1,0,1,1,16.0
+Невідомо,tablet,Germany,19,0,0,0,0,0.0
+direct,desktop,Myanmar (Burma),19,0,0,0,0,0.0
+direct,desktop,Tunisia,19,0,0,0,0,0.0
+organic,mobile,Lebanon,19,1,0,1,1,175.0
+direct,desktop,Costa Rica,18,0,0,0,0,0.0
+cpc,mobile,Romania,18,0,0,0,0,0.0
+cpc,desktop,Bangladesh,18,0,0,0,0,0.0
+direct,desktop,Palestine,18,0,0,0,0,0.0
+organic,mobile,Cyprus,18,0,0,0,0,0.0
+Невідомо,mobile,Lithuania,18,0,0,0,0,0.0
+referral,tablet,France,18,2,0,2,1,110.0
+direct,mobile,Lithuania,18,0,0,0,0,0.0
+Невідомо,desktop,North Macedonia,18,0,0,0,0,0.0
+referral,desktop,Jordan,18,0,0,0,0,0.0
+Невідомо,tablet,France,18,0,0,0,0,0.0
+direct,desktop,Latvia,18,0,0,0,0,0.0
+referral,mobile,Bulgaria,18,1,0,1,1,40.0
+cpc,mobile,Finland,18,1,0,1,1,228.0
+referral,mobile,New Zealand,18,0,0,0,0,0.0
+organic,mobile,Belarus,18,0,0,0,0,0.0
+Невідомо,desktop,Lebanon,18,1,0,1,1,23.0
+organic,tablet,Netherlands,18,1,0,1,1,89.0
+organic,mobile,Jordan,18,0,0,0,0,0.0
+cpc,mobile,Philippines,18,0,0,0,0,0.0
+organic,mobile,Dominican Republic,18,0,0,0,0,0.0
+Невідомо,desktop,Kuwait,18,1,1,2,2,81.0
+direct,mobile,Dominican Republic,18,0,0,0,0,0.0
+Невідомо,mobile,Iraq,18,0,0,0,0,0.0
+direct,desktop,Guatemala,18,1,0,1,0,0.0
+referral,tablet,Italy,18,0,0,0,0,0.0
+Невідомо,desktop,Algeria,18,0,0,0,0,0.0
+cpc,mobile,Argentina,18,1,0,1,1,95.0
+referral,desktop,Algeria,18,0,0,0,0,0.0
+Невідомо,desktop,Georgia,18,0,0,0,0,0.0
+Невідомо,desktop,Puerto Rico,17,1,0,1,1,153.0
+referral,desktop,Cambodia,17,1,0,1,1,45.0
+direct,desktop,Cambodia,17,0,0,0,0,0.0
+Невідомо,mobile,Ecuador,17,0,0,0,0,0.0
+direct,tablet,South Korea,17,0,0,0,0,0.0
+organic,mobile,El Salvador,17,0,0,0,0,0.0
+organic,tablet,(not set),17,0,0,0,0,0.0
+cpc,mobile,Belgium,17,0,0,0,0,0.0
+organic,desktop,El Salvador,17,0,0,0,0,0.0
+organic,mobile,Palestine,17,0,0,0,0,0.0
+Невідомо,tablet,Japan,17,0,0,0,0,0.0
+Невідомо,tablet,Indonesia,17,0,0,0,0,0.0
+organic,mobile,Albania,17,0,0,0,0,0.0
+cpc,mobile,Austria,17,0,0,0,0,0.0
+organic,mobile,Tunisia,17,1,0,1,0,0.0
+direct,desktop,Qatar,16,0,0,0,0,0.0
+referral,tablet,China,16,1,0,1,1,161.0
+referral,mobile,Ecuador,16,1,0,1,1,72.0
+organic,desktop,Bahrain,16,0,0,0,0,0.0
+direct,desktop,Uruguay,16,1,1,2,2,74.0
+cpc,desktop,Morocco,16,0,0,0,0,0.0
+organic,mobile,Venezuela,16,1,0,1,1,11.0
+Невідомо,tablet,Taiwan,16,1,0,1,1,20.0
+direct,tablet,Italy,16,0,0,0,0,0.0
+cpc,mobile,Bangladesh,16,0,0,0,0,0.0
+organic,mobile,Nepal,16,0,0,0,0,0.0
+Невідомо,tablet,Singapore,16,0,0,0,0,0.0
+direct,desktop,North Macedonia,16,1,0,1,1,94.0
+organic,mobile,Uruguay,16,1,0,1,1,38.0
+Невідомо,desktop,Latvia,16,1,0,1,1,20.0
+organic,tablet,Malaysia,16,0,0,0,0,0.0
+referral,mobile,Sri Lanka,16,1,1,2,2,113.0
+organic,tablet,Philippines,16,2,0,2,1,76.0
+direct,mobile,Tunisia,16,0,0,0,0,0.0
+referral,desktop,Tunisia,16,1,0,1,1,80.0
+organic,tablet,Hong Kong,15,1,0,1,1,7.0
+referral,desktop,Dominican Republic,15,0,0,0,0,0.0
+organic,desktop,Paraguay,15,0,0,0,0,0.0
+referral,tablet,Netherlands,15,1,0,1,1,85.0
+referral,tablet,South Korea,15,0,0,0,0,0.0
+cpc,desktop,Chile,15,0,0,0,0,0.0
+Невідомо,desktop,Dominican Republic,15,0,0,0,0,0.0
+Невідомо,desktop,Azerbaijan,15,0,0,0,0,0.0
+Невідомо,mobile,Costa Rica,15,0,0,0,0,0.0
+organic,tablet,Russia,15,0,0,0,0,0.0
+organic,desktop,Albania,15,0,0,0,0,0.0
+Невідомо,mobile,Croatia,15,0,0,0,0,0.0
+referral,desktop,Slovenia,15,0,0,0,0,0.0
+Невідомо,desktop,Qatar,15,0,0,0,0,0.0
+organic,mobile,Iraq,14,0,0,0,0,0.0
+direct,desktop,Azerbaijan,14,0,0,0,0,0.0
+direct,mobile,Jordan,14,0,0,0,0,0.0
+direct,desktop,Jamaica,14,0,0,0,0,0.0
+referral,desktop,Puerto Rico,14,0,0,0,0,0.0
+organic,mobile,Mongolia,14,0,0,0,0,0.0
+direct,mobile,Costa Rica,14,1,0,1,1,30.0
+referral,desktop,Kazakhstan,14,0,0,0,0,0.0
+Невідомо,desktop,Costa Rica,14,0,0,0,0,0.0
+referral,tablet,Japan,14,0,0,0,0,0.0
+Невідомо,mobile,Puerto Rico,14,0,0,0,0,0.0
+organic,desktop,Cyprus,14,1,0,1,1,15.0
+direct,tablet,Poland,14,0,0,0,0,0.0
+organic,mobile,Georgia,14,0,0,0,0,0.0
+organic,tablet,Ireland,14,0,0,0,0,0.0
+organic,mobile,Cambodia,14,0,0,0,0,0.0
+Невідомо,mobile,Kazakhstan,13,0,0,0,0,0.0
+direct,desktop,Algeria,13,1,0,1,1,63.0
+organic,desktop,Panama,13,1,0,1,1,44.0
+organic,tablet,Portugal,13,0,0,0,0,0.0
+organic,tablet,Belgium,13,1,0,1,0,0.0
+direct,mobile,Ecuador,13,1,0,1,1,28.0
+Невідомо,desktop,Estonia,13,0,0,0,0,0.0
+Невідомо,mobile,Nepal,13,0,0,0,0,0.0
+referral,tablet,Singapore,13,1,0,1,1,34.0
+direct,desktop,Lebanon,13,0,0,0,0,0.0
+direct,tablet,(not set),13,0,0,0,0,0.0
+direct,desktop,Georgia,13,0,0,0,0,0.0
+direct,desktop,Estonia,13,0,0,0,0,0.0
+cpc,mobile,United Arab Emirates,13,0,0,0,0,0.0
+organic,mobile,Latvia,13,0,0,0,0,0.0
+organic,desktop,Bahamas,13,1,0,1,1,24.0
+cpc,desktop,Sri Lanka,13,0,0,0,0,0.0
+organic,desktop,Ghana,13,0,0,0,0,0.0
+cpc,desktop,Finland,13,0,0,0,0,0.0
+referral,mobile,Azerbaijan,13,0,0,0,0,0.0
+organic,tablet,Greece,13,0,0,0,0,0.0
+referral,desktop,Kuwait,13,0,0,0,0,0.0
+direct,mobile,Ghana,13,0,0,0,0,0.0
+referral,tablet,Germany,12,0,0,0,0,0.0
+direct,desktop,Belarus,12,0,0,0,0,0.0
+organic,mobile,Trinidad & Tobago,12,0,0,0,0,0.0
+direct,tablet,Brazil,12,0,0,0,0,0.0
+organic,desktop,Macao,12,0,0,0,0,0.0
+direct,desktop,Iceland,12,0,0,0,0,0.0
+organic,mobile,Macao,12,0,0,0,0,0.0
+organic,mobile,Qatar,12,0,0,0,0,0.0
+Невідомо,mobile,Tunisia,12,0,0,0,0,0.0
+direct,desktop,Kosovo,12,0,0,0,0,0.0
+direct,desktop,Bolivia,12,0,0,0,0,0.0
+direct,mobile,Lebanon,12,0,0,0,0,0.0
+Невідомо,tablet,Brazil,12,0,0,0,0,0.0
+direct,desktop,Venezuela,12,0,0,0,0,0.0
+referral,tablet,Taiwan,12,0,0,0,0,0.0
+referral,mobile,Serbia,12,0,0,0,0,0.0
+cpc,mobile,Sri Lanka,12,0,0,0,0,0.0
+organic,desktop,Kosovo,12,0,0,0,0,0.0
+cpc,desktop,Norway,12,0,0,0,0,0.0
+direct,mobile,Kazakhstan,12,0,0,0,0,0.0
+cpc,tablet,United Kingdom,12,0,0,0,0,0.0
+organic,desktop,Armenia,12,0,0,0,0,0.0
+referral,mobile,Costa Rica,11,0,0,0,0,0.0
+organic,mobile,Estonia,11,0,0,0,0,0.0
+Невідомо,mobile,Algeria,11,0,0,0,0,0.0
+Невідомо,desktop,Belarus,11,0,0,0,0,0.0
+organic,tablet,Switzerland,11,0,0,0,0,0.0
+referral,desktop,Azerbaijan,11,0,0,0,0,0.0
+Невідомо,tablet,Ireland,11,0,0,0,0,0.0
+organic,mobile,Bosnia & Herzegovina,11,0,0,0,0,0.0
+referral,desktop,Cyprus,11,0,0,0,0,0.0
+direct,mobile,Bolivia,11,1,0,1,0,0.0
+cpc,desktop,Bulgaria,11,0,0,0,0,0.0
+referral,mobile,Tunisia,11,0,0,0,0,0.0
+organic,desktop,Luxembourg,11,0,0,0,0,0.0
+referral,mobile,Georgia,11,1,0,1,1,21.0
+Невідомо,desktop,El Salvador,11,1,1,3,3,165.0
+Невідомо,mobile,Jordan,11,1,1,2,2,42.0
+organic,mobile,Myanmar (Burma),11,0,0,0,0,0.0
+cpc,desktop,Hungary,11,0,0,0,0,0.0
+organic,tablet,Colombia,11,0,0,0,0,0.0
+organic,desktop,Bosnia & Herzegovina,11,0,0,0,0,0.0
+Невідомо,mobile,Venezuela,11,0,0,0,0,0.0
+referral,desktop,Belarus,11,1,0,1,1,80.0
+Невідомо,mobile,Kenya,11,0,0,0,0,0.0
+direct,mobile,Qatar,11,0,0,0,0,0.0
+direct,mobile,Guatemala,11,0,0,0,0,0.0
+organic,mobile,Jamaica,11,0,0,0,0,0.0
+direct,desktop,Nepal,11,0,0,0,0,0.0
+direct,mobile,Myanmar (Burma),11,0,0,0,0,0.0
+referral,mobile,Iraq,11,0,0,0,0,0.0
+Невідомо,desktop,Uruguay,11,0,0,0,0,0.0
+Невідомо,tablet,Australia,10,0,0,0,0,0.0
+referral,desktop,Iraq,10,0,0,0,0,0.0
+referral,mobile,Latvia,10,0,0,0,0,0.0
+direct,tablet,Turkey,10,0,0,0,0,0.0
+Невідомо,mobile,Latvia,10,0,0,0,0,0.0
+referral,desktop,Qatar,10,0,0,0,0,0.0
+referral,desktop,Myanmar (Burma),10,0,0,0,0,0.0
+direct,tablet,Colombia,10,0,0,0,0,0.0
+direct,desktop,Oman,10,0,0,0,0,0.0
+cpc,desktop,Algeria,10,0,0,0,0,0.0
+Невідомо,desktop,Nepal,10,0,0,0,0,0.0
+referral,tablet,Poland,10,0,0,0,0,0.0
+referral,desktop,Kenya,10,0,0,0,0,0.0
+referral,mobile,Kuwait,10,0,0,0,0,0.0
+direct,mobile,Kuwait,10,1,0,1,1,16.0
+organic,mobile,Guatemala,10,1,0,1,1,16.0
+direct,mobile,Iceland,10,1,0,1,0,0.0
+organic,desktop,Honduras,10,0,0,0,0,0.0
+referral,mobile,Algeria,10,0,0,0,0,0.0
+cpc,mobile,Morocco,10,0,0,0,0,0.0
+cpc,mobile,Norway,10,0,0,0,0,0.0
+cpc,desktop,Slovakia,10,0,0,0,0,0.0
+referral,mobile,Belarus,10,0,0,0,0,0.0
+cpc,desktop,Kenya,10,0,0,0,0,0.0
+cpc,mobile,Chile,10,0,0,0,0,0.0
+organic,mobile,Panama,10,0,0,0,0,0.0
+referral,tablet,Sweden,10,0,0,0,0,0.0
+direct,tablet,Japan,10,0,0,0,0,0.0
+direct,mobile,Palestine,10,0,0,0,0,0.0
+cpc,mobile,Saudi Arabia,10,0,0,0,0,0.0
+organic,tablet,Peru,10,0,0,0,0,0.0
+Невідомо,mobile,Dominican Republic,10,2,0,2,2,130.0
+Невідомо,tablet,Poland,10,0,0,0,0,0.0
+Невідомо,desktop,Trinidad & Tobago,10,0,0,0,0,0.0
+referral,desktop,Latvia,9,0,0,0,0,0.0
+direct,tablet,Mexico,9,1,0,1,1,18.0
+referral,tablet,Indonesia,9,0,0,0,0,0.0
+organic,tablet,Argentina,9,0,0,0,0,0.0
+cpc,mobile,Croatia,9,0,0,0,0,0.0
+referral,desktop,Costa Rica,9,1,0,1,1,26.0
+direct,mobile,Mongolia,9,0,0,0,0,0.0
+cpc,tablet,France,9,0,0,0,0,0.0
+Невідомо,desktop,Cambodia,9,0,0,0,0,0.0
+referral,desktop,Uruguay,9,1,0,1,1,69.0
+Невідомо,desktop,Honduras,9,0,0,0,0,0.0
+organic,mobile,Oman,9,0,0,0,0,0.0
+cpc,desktop,Serbia,9,0,0,0,0,0.0
+direct,desktop,Malta,9,0,0,0,0,0.0
+referral,desktop,Estonia,9,0,0,0,0,0.0
+direct,mobile,Venezuela,9,0,0,0,0,0.0
+referral,tablet,Mexico,9,0,0,0,0,0.0
+referral,tablet,Australia,9,0,0,0,0,0.0
+direct,desktop,Ghana,9,0,0,0,0,0.0
+Невідомо,desktop,Cyprus,9,0,0,0,0,0.0
+Невідомо,mobile,Myanmar (Burma),9,0,0,0,0,0.0
+cpc,desktop,New Zealand,9,0,0,0,0,0.0
+direct,tablet,Russia,9,0,0,0,0,0.0
+direct,desktop,Panama,9,0,0,0,0,0.0
+cpc,desktop,Ecuador,9,0,0,0,0,0.0
+Невідомо,mobile,Belarus,9,0,0,0,0,0.0
+cpc,mobile,South Africa,9,0,0,0,0,0.0
+referral,desktop,El Salvador,9,0,0,0,0,0.0
+direct,desktop,Mongolia,9,0,0,0,0,0.0
+referral,tablet,Spain,9,0,0,0,0,0.0
+Невідомо,tablet,South Korea,9,0,0,0,0,0.0
+direct,mobile,Belarus,9,0,0,0,0,0.0
+referral,desktop,Armenia,9,0,0,0,0,0.0
+organic,desktop,Mongolia,9,1,0,1,1,79.0
+direct,mobile,Nepal,9,0,0,0,0,0.0
+Невідомо,tablet,Philippines,9,0,0,0,0,0.0
+Невідомо,mobile,Bosnia & Herzegovina,9,0,0,0,0,0.0
+cpc,desktop,Lithuania,9,0,0,0,0,0.0
+direct,tablet,Portugal,9,0,0,0,0,0.0
+direct,desktop,El Salvador,8,0,0,0,0,0.0
+direct,tablet,Ukraine,8,0,0,0,0,0.0
+referral,desktop,North Macedonia,8,1,0,1,1,46.0
+direct,mobile,Estonia,8,0,0,0,0,0.0
+referral,mobile,Nepal,8,0,0,0,0,0.0
+cpc,mobile,Ecuador,8,0,0,0,0,0.0
+direct,mobile,Jamaica,8,0,0,0,0,0.0
+referral,mobile,Uruguay,8,1,0,1,1,16.0
+organic,mobile,Ghana,8,0,0,0,0,0.0
+direct,mobile,Georgia,8,0,0,0,0,0.0
+Невідомо,tablet,Netherlands,8,1,0,1,1,13.0
+direct,tablet,Indonesia,8,0,0,0,0,0.0
+Невідомо,tablet,Russia,8,0,0,0,0,0.0
+direct,tablet,Peru,8,0,0,0,0,0.0
+Невідомо,desktop,Venezuela,8,0,0,0,0,0.0
+Невідомо,mobile,Kuwait,8,1,0,1,1,40.0
+direct,mobile,Azerbaijan,8,0,0,0,0,0.0
+cpc,mobile,Hungary,8,0,0,0,0,0.0
+cpc,tablet,Spain,8,0,0,0,0,0.0
+Невідомо,desktop,Luxembourg,8,0,0,0,0,0.0
+organic,tablet,Denmark,8,0,0,0,0,0.0
+Невідомо,mobile,Cambodia,8,0,0,0,0,0.0
+cpc,desktop,Nigeria,8,0,0,0,0,0.0
+Невідомо,mobile,Bolivia,8,0,0,0,0,0.0
+referral,mobile,Palestine,8,0,0,0,0,0.0
+referral,mobile,Slovenia,8,0,0,0,0,0.0
+Невідомо,tablet,Vietnam,8,1,0,1,1,22.0
+direct,tablet,Ireland,8,0,0,0,0,0.0
+direct,mobile,Cambodia,8,0,0,0,0,0.0
+Невідомо,desktop,Mongolia,8,0,0,0,0,0.0
+organic,tablet,Pakistan,8,0,0,0,0,0.0
+direct,mobile,Luxembourg,8,0,0,0,0,0.0
+direct,desktop,Armenia,8,0,0,0,0,0.0
+organic,mobile,Iceland,8,0,0,0,0,0.0
+referral,tablet,Hong Kong,8,0,0,0,0,0.0
+direct,mobile,Honduras,8,1,0,1,1,14.0
+Невідомо,desktop,Bolivia,8,0,0,0,0,0.0
+Невідомо,mobile,Azerbaijan,7,0,0,0,0,0.0
+Невідомо,desktop,Jamaica,7,0,0,0,0,0.0
+Невідомо,tablet,Belgium,7,0,0,0,0,0.0
+Невідомо,tablet,(not set),7,0,0,0,0,0.0
+direct,mobile,North Macedonia,7,0,0,0,0,0.0
+cpc,mobile,Slovakia,7,0,0,0,0,0.0
+organic,mobile,Honduras,7,0,0,0,0,0.0
+Невідомо,tablet,Pakistan,7,0,0,0,0,0.0
+cpc,mobile,Costa Rica,7,0,0,0,0,0.0
+Невідомо,desktop,Myanmar (Burma),7,0,0,0,0,0.0
+organic,desktop,Trinidad & Tobago,7,0,0,0,0,0.0
+organic,mobile,Kosovo,7,0,0,0,0,0.0
+direct,tablet,Czechia,7,1,0,1,1,34.0
+cpc,desktop,Palestine,7,0,0,0,0,0.0
+cpc,desktop,Slovenia,7,0,0,0,0,0.0
+referral,mobile,Kenya,7,0,0,0,0,0.0
+referral,mobile,Dominican Republic,7,0,0,0,0,0.0
+referral,mobile,Kazakhstan,7,0,0,0,0,0.0
+cpc,tablet,China,7,0,0,0,0,0.0
+Невідомо,desktop,Guatemala,7,1,0,1,1,84.0
+referral,desktop,Georgia,7,0,0,0,0,0.0
+Невідомо,tablet,Switzerland,7,0,0,0,0,0.0
+referral,desktop,Guatemala,7,1,0,1,1,52.0
+Невідомо,mobile,Iceland,7,0,0,0,0,0.0
+referral,desktop,Luxembourg,7,0,0,0,0,0.0
+Невідомо,mobile,Luxembourg,7,1,0,1,1,12.0
+cpc,desktop,Estonia,7,0,0,0,0,0.0
+Невідомо,mobile,El Salvador,7,0,0,0,0,0.0
+Невідомо,mobile,Jamaica,7,0,0,0,0,0.0
+organic,mobile,Bahamas,7,0,0,0,0,0.0
+organic,tablet,Thailand,7,0,0,0,0,0.0
+referral,mobile,Puerto Rico,7,0,0,0,0,0.0
+Невідомо,mobile,Georgia,7,0,0,0,0,0.0
+cpc,mobile,Bulgaria,7,0,0,0,0,0.0
+direct,tablet,Romania,7,0,0,0,0,0.0
+cpc,desktop,South Africa,7,0,0,0,0,0.0
+referral,tablet,Russia,7,0,0,0,0,0.0
+Невідомо,desktop,Iceland,7,0,0,0,0,0.0
+referral,desktop,Nepal,7,0,0,0,0,0.0
+Невідомо,tablet,Peru,7,0,0,0,0,0.0
+direct,mobile,El Salvador,7,0,0,0,0,0.0
+referral,desktop,Lebanon,7,0,0,0,0,0.0
+organic,tablet,Ukraine,7,0,0,0,0,0.0
+organic,mobile,Bahrain,7,0,0,0,0,0.0
+referral,mobile,Lithuania,7,0,0,0,0,0.0
+Невідомо,mobile,Uruguay,7,1,0,1,1,38.0
+cpc,mobile,Nigeria,7,0,0,0,0,0.0
+referral,desktop,Bolivia,7,0,0,0,0,0.0
+cpc,desktop,Iraq,7,0,0,0,0,0.0
+Невідомо,tablet,Malaysia,7,0,0,0,0,0.0
+Невідомо,desktop,Albania,7,0,0,0,0,0.0
+Невідомо,desktop,Palestine,7,0,0,0,0,0.0
+direct,mobile,Oman,7,0,0,0,0,0.0
+direct,desktop,Bosnia & Herzegovina,7,0,0,0,0,0.0
+Невідомо,mobile,Panama,7,0,0,0,0,0.0
+direct,mobile,Albania,7,1,0,1,1,31.0
+organic,desktop,Bolivia,7,0,0,0,0,0.0
+Невідомо,mobile,Cyprus,7,0,0,0,0,0.0
+cpc,desktop,Latvia,7,0,0,0,0,0.0
+direct,mobile,Macao,7,0,0,0,0,0.0
+referral,tablet,Vietnam,6,0,0,0,0,0.0
+referral,mobile,Luxembourg,6,0,0,0,0,0.0
+Невідомо,mobile,North Macedonia,6,1,0,1,1,153.0
+referral,mobile,Trinidad & Tobago,6,0,0,0,0,0.0
+referral,mobile,Cambodia,6,0,0,0,0,0.0
+direct,tablet,Israel,6,0,0,0,0,0.0
+direct,mobile,Cyprus,6,0,0,0,0,0.0
+referral,desktop,Panama,6,0,0,0,0,0.0
+Невідомо,desktop,Oman,6,0,0,0,0,0.0
+direct,mobile,Bosnia & Herzegovina,6,1,0,1,1,49.0
+direct,tablet,Switzerland,6,0,0,0,0,0.0
+direct,mobile,Bahamas,6,0,0,0,0,0.0
+referral,tablet,Belgium,6,0,0,0,0,0.0
+cpc,desktop,Croatia,6,0,0,0,0,0.0
+direct,mobile,Uruguay,6,0,0,0,0,0.0
+direct,tablet,Philippines,6,0,0,0,0,0.0
+referral,mobile,Estonia,6,0,0,0,0,0.0
+organic,tablet,United Arab Emirates,6,0,0,0,0,0.0
+direct,mobile,Malta,6,0,0,0,0,0.0
+cpc,mobile,Iraq,6,0,0,0,0,0.0
+direct,tablet,Argentina,6,0,0,0,0,0.0
+referral,mobile,Armenia,6,0,0,0,0,0.0
+referral,desktop,Iceland,6,0,0,0,0,0.0
+direct,desktop,Paraguay,6,0,0,0,0,0.0
+Невідомо,mobile,Lebanon,6,0,0,0,0,0.0
+cpc,desktop,Jordan,6,0,0,0,0,0.0
+cpc,desktop,Kuwait,6,0,0,0,0,0.0
+referral,tablet,Romania,6,0,0,0,0,0.0
+referral,tablet,Malaysia,6,0,0,0,0,0.0
+organic,mobile,Armenia,6,0,0,0,0,0.0
+referral,desktop,Mongolia,6,0,0,0,0,0.0
+organic,tablet,Israel,6,0,0,0,0,0.0
+referral,mobile,Myanmar (Burma),6,0,0,0,0,0.0
+referral,mobile,Jordan,6,0,0,0,0,0.0
+Невідомо,mobile,Palestine,6,0,0,0,0,0.0
+referral,mobile,Jamaica,6,0,0,0,0,0.0
+direct,desktop,Albania,6,0,0,0,0,0.0
+direct,mobile,Armenia,6,1,0,1,1,85.0
+organic,tablet,Sweden,6,0,0,0,0,0.0
+direct,desktop,Honduras,6,0,0,0,0,0.0
+organic,tablet,Vietnam,6,0,0,0,0,0.0
+Невідомо,desktop,Malta,6,0,0,0,0,0.0
+direct,tablet,Sweden,6,0,0,0,0,0.0
+Невідомо,desktop,Armenia,6,0,0,0,0,0.0
+Невідомо,tablet,Sweden,6,0,0,0,0,0.0
+direct,mobile,Latvia,6,1,0,1,1,38.0
+organic,mobile,Luxembourg,6,0,0,0,0,0.0
+cpc,desktop,Cyprus,6,0,0,0,0,0.0
+referral,desktop,Palestine,6,0,0,0,0,0.0
+direct,mobile,Kosovo,6,0,0,0,0,0.0
+direct,tablet,Hong Kong,6,0,0,0,0,0.0
+organic,mobile,Paraguay,5,0,0,0,0,0.0
+direct,tablet,Belgium,5,0,0,0,0,0.0
+Невідомо,mobile,Bahamas,5,0,0,0,0,0.0
+Невідомо,mobile,Albania,5,0,0,0,0,0.0
+referral,tablet,Philippines,5,0,0,0,0,0.0
+Невідомо,tablet,Greece,5,0,0,0,0,0.0
+Невідомо,mobile,Macao,5,0,0,0,0,0.0
+cpc,mobile,New Zealand,5,0,0,0,0,0.0
+organic,tablet,Morocco,5,0,0,0,0,0.0
+cpc,desktop,Bahamas,5,0,0,0,0,0.0
+Невідомо,tablet,Turkey,5,0,0,0,0,0.0
+Невідомо,tablet,Saudi Arabia,5,0,0,0,0,0.0
+cpc,tablet,Japan,5,0,0,0,0,0.0
+organic,tablet,Austria,5,1,0,1,1,30.0
+cpc,desktop,Myanmar (Burma),5,0,0,0,0,0.0
+cpc,tablet,Hong Kong,5,0,0,0,0,0.0
+direct,tablet,Vietnam,5,0,0,0,0,0.0
+Невідомо,mobile,Oman,5,0,0,0,0,0.0
+referral,mobile,Guatemala,5,0,0,0,0,0.0
+referral,desktop,Trinidad & Tobago,5,0,0,0,0,0.0
+cpc,mobile,Egypt,5,0,0,0,0,0.0
+cpc,mobile,Kazakhstan,5,0,0,0,0,0.0
+cpc,mobile,Slovenia,5,0,0,0,0,0.0
+referral,desktop,Macao,5,1,0,1,1,42.0
+referral,tablet,Turkey,5,0,0,0,0,0.0
+referral,tablet,Portugal,5,0,0,0,0,0.0
+direct,tablet,Pakistan,5,0,0,0,0,0.0
+referral,tablet,Colombia,5,0,0,0,0,0.0
+cpc,mobile,Jordan,5,0,0,0,0,0.0
+Невідомо,desktop,Bahamas,5,0,0,0,0,0.0
+referral,desktop,Bosnia & Herzegovina,5,0,0,0,0,0.0
+Невідомо,mobile,Armenia,5,0,0,0,0,0.0
+Невідомо,mobile,Qatar,5,0,0,0,0,0.0
+Невідомо,mobile,Guatemala,5,0,0,0,0,0.0
+referral,desktop,Ghana,5,0,0,0,0,0.0
+Невідомо,tablet,Israel,5,0,0,0,0,0.0
+Невідомо,mobile,Paraguay,5,0,0,0,0,0.0
+referral,desktop,Bahamas,5,0,0,0,0,0.0
+referral,desktop,Albania,5,0,0,0,0,0.0
+cpc,mobile,Algeria,5,0,0,0,0,0.0
+referral,desktop,Venezuela,5,0,0,0,0,0.0
+organic,mobile,Malta,5,0,0,0,0,0.0
+cpc,desktop,Belarus,5,0,0,0,0,0.0
+Невідомо,desktop,Bosnia & Herzegovina,5,0,0,0,0,0.0
+direct,tablet,Malaysia,5,0,0,0,0,0.0
+direct,desktop,Trinidad & Tobago,5,0,0,0,0,0.0
+Невідомо,desktop,Ghana,5,0,0,0,0,0.0
+Невідомо,tablet,Romania,5,1,1,2,1,76.0
+Невідомо,mobile,Kosovo,5,0,0,0,0,0.0
+cpc,tablet,Taiwan,5,0,0,0,0,0.0
+organic,tablet,Finland,5,0,0,0,0,0.0
+organic,tablet,Egypt,5,0,0,0,0,0.0
+Невідомо,desktop,Bahrain,4,0,0,0,0,0.0
+cpc,tablet,Vietnam,4,0,0,0,0,0.0
+referral,mobile,Iceland,4,0,0,0,0,0.0
+organic,tablet,Romania,4,0,0,0,0,0.0
+referral,desktop,Jamaica,4,0,0,0,0,0.0
+direct,desktop,Bahamas,4,0,0,0,0,0.0
+referral,tablet,Israel,4,0,0,0,0,0.0
+referral,mobile,Albania,4,0,0,0,0,0.0
+cpc,tablet,South Korea,4,0,0,0,0,0.0
+referral,tablet,Thailand,4,0,0,0,0,0.0
+referral,desktop,Oman,4,0,0,0,0,0.0
+Невідомо,desktop,Paraguay,4,0,0,0,0,0.0
+referral,mobile,Malta,4,0,0,0,0,0.0
+referral,tablet,(not set),4,0,0,0,0,0.0
+cpc,desktop,Dominican Republic,4,1,0,1,1,138.0
+referral,mobile,Bahrain,4,0,0,0,0,0.0
+cpc,mobile,Tunisia,4,0,0,0,0,0.0
+cpc,desktop,Qatar,4,0,0,0,0,0.0
+Невідомо,desktop,Macao,4,0,0,0,0,0.0
+cpc,mobile,Azerbaijan,4,0,0,0,0,0.0
+cpc,tablet,Singapore,4,0,0,0,0,0.0
+cpc,tablet,Germany,4,1,0,1,1,35.0
+cpc,mobile,Kosovo,4,1,0,1,1,20.0
+direct,tablet,Azerbaijan,4,0,0,0,0,0.0
+referral,tablet,Slovakia,4,1,0,1,0,0.0
+organic,tablet,Norway,4,0,0,0,0,0.0
+referral,mobile,Qatar,4,1,0,1,1,30.0
+Невідомо,desktop,Panama,4,0,0,0,0,0.0
+organic,tablet,Ecuador,4,0,0,0,0,0.0
+direct,tablet,Hungary,4,0,0,0,0,0.0
+Невідомо,desktop,Kosovo,4,0,0,0,0,0.0
+referral,mobile,Panama,4,0,0,0,0,0.0
+cpc,mobile,Jamaica,4,0,0,0,0,0.0
+referral,mobile,Macao,4,0,0,0,0,0.0
+referral,desktop,Honduras,4,0,0,0,0,0.0
+cpc,desktop,Ghana,4,0,0,0,0,0.0
+cpc,desktop,Kazakhstan,4,0,0,0,0,0.0
+Невідомо,tablet,Thailand,4,0,0,0,0,0.0
+cpc,mobile,Venezuela,4,0,0,0,0,0.0
+referral,mobile,Bolivia,4,1,0,1,1,92.0
+organic,tablet,Serbia,4,0,0,0,0,0.0
+cpc,mobile,Nepal,4,0,0,0,0,0.0
+referral,desktop,Paraguay,4,0,0,0,0,0.0
+cpc,desktop,Bosnia & Herzegovina,4,0,0,0,0,0.0
+organic,mobile,Bolivia,4,0,0,0,0,0.0
+Невідомо,mobile,Estonia,4,0,0,0,0,0.0
+cpc,mobile,Serbia,4,0,0,0,0,0.0
+referral,mobile,Paraguay,4,1,0,1,1,30.0
+cpc,desktop,Guatemala,4,0,0,0,0,0.0
+referral,mobile,Bahamas,4,0,0,0,0,0.0
+direct,mobile,Bahrain,4,0,0,0,0,0.0
+organic,tablet,Croatia,4,0,0,0,0,0.0
+cpc,tablet,Netherlands,4,0,0,0,0,0.0
+direct,tablet,Sri Lanka,4,0,0,0,0,0.0
+Невідомо,mobile,Bahrain,4,0,0,0,0,0.0
+referral,tablet,Ireland,4,0,0,0,0,0.0
+direct,tablet,Egypt,4,0,0,0,0,0.0
+Невідомо,mobile,Ghana,4,0,0,0,0,0.0
+cpc,tablet,Italy,4,0,0,0,0,0.0
+Невідомо,mobile,Mongolia,4,0,0,0,0,0.0
+Невідомо,tablet,Bulgaria,4,0,0,0,0,0.0
+Невідомо,tablet,Colombia,4,0,0,0,0,0.0
+direct,desktop,Bahrain,4,0,0,0,0,0.0
+cpc,tablet,Indonesia,4,0,0,0,0,0.0
+direct,tablet,Thailand,3,1,0,1,1,100.0
+direct,desktop,Macao,3,0,0,0,0,0.0
+referral,tablet,Greece,3,0,0,0,0,0.0
+cpc,tablet,Turkey,3,0,0,0,0,0.0
+cpc,tablet,Brazil,3,0,0,0,0,0.0
+cpc,mobile,Latvia,3,0,0,0,0,0.0
+Невідомо,tablet,Morocco,3,0,0,0,0,0.0
+cpc,desktop,Panama,3,0,0,0,0,0.0
+cpc,desktop,Nepal,3,0,0,0,0,0.0
+Невідомо,tablet,Portugal,3,0,0,0,0,0.0
+cpc,desktop,Puerto Rico,3,0,0,0,0,0.0
+cpc,mobile,Lebanon,3,0,0,0,0,0.0
+referral,mobile,Venezuela,3,0,0,0,0,0.0
+referral,tablet,United Arab Emirates,3,0,0,0,0,0.0
+cpc,mobile,North Macedonia,3,0,0,0,0,0.0
+referral,tablet,Austria,3,0,0,0,0,0.0
+referral,tablet,Brazil,3,0,0,0,0,0.0
+Невідомо,tablet,South Africa,3,0,0,0,0,0.0
+referral,tablet,Argentina,3,0,0,0,0,0.0
+direct,tablet,United Arab Emirates,3,1,0,1,1,42.0
+cpc,mobile,Uruguay,3,0,0,0,0,0.0
+cpc,mobile,Cambodia,3,0,0,0,0,0.0
+referral,mobile,North Macedonia,3,0,0,0,0,0.0
+cpc,tablet,Chile,3,0,0,0,0,0.0
+direct,tablet,Austria,3,0,0,0,0,0.0
+cpc,mobile,Palestine,3,0,0,0,0,0.0
+referral,tablet,Finland,3,0,0,0,0,0.0
+organic,tablet,Saudi Arabia,3,0,0,0,0,0.0
+organic,tablet,New Zealand,3,0,0,0,0,0.0
+organic,tablet,Bangladesh,3,0,0,0,0,0.0
+cpc,mobile,Qatar,3,0,0,0,0,0.0
+cpc,desktop,Albania,3,0,0,0,0,0.0
+organic,tablet,Paraguay,3,0,0,0,0,0.0
+Невідомо,tablet,Austria,3,1,0,1,1,14.0
+cpc,desktop,Mongolia,3,0,0,0,0,0.0
+organic,tablet,Slovakia,3,0,0,0,0,0.0
+cpc,desktop,Bahrain,3,1,0,1,1,206.0
+cpc,desktop,Azerbaijan,3,0,0,0,0,0.0
+referral,desktop,Malta,3,1,1,2,2,393.0
+direct,tablet,Bangladesh,3,0,0,0,0,0.0
+Невідомо,tablet,Ukraine,3,0,0,0,0,0.0
+organic,tablet,Bahrain,3,0,0,0,0,0.0
+referral,mobile,Honduras,3,0,0,0,0,0.0
+Невідомо,mobile,Trinidad & Tobago,3,0,0,0,0,0.0
+direct,mobile,Panama,3,0,0,0,0,0.0
+Невідомо,tablet,Mexico,3,0,0,0,0,0.0
+direct,mobile,Paraguay,3,0,0,0,0,0.0
+Невідомо,tablet,Denmark,3,0,0,0,0,0.0
+organic,tablet,Slovenia,3,0,0,0,0,0.0
+direct,desktop,Luxembourg,3,0,0,0,0,0.0
+direct,tablet,Greece,3,0,0,0,0,0.0
+Невідомо,tablet,Czechia,3,0,0,0,0,0.0
+cpc,mobile,Kuwait,3,0,0,0,0,0.0
+referral,tablet,Uruguay,2,1,0,1,1,14.0
+cpc,mobile,Paraguay,2,0,0,0,0,0.0
+cpc,mobile,Trinidad & Tobago,2,0,0,0,0,0.0
+direct,tablet,Nigeria,2,0,0,0,0,0.0
+cpc,tablet,Finland,2,0,0,0,0,0.0
+organic,tablet,Jordan,2,0,0,0,0,0.0
+referral,mobile,Ghana,2,0,0,0,0,0.0
+cpc,desktop,North Macedonia,2,0,0,0,0,0.0
+referral,mobile,Mongolia,2,0,0,0,0,0.0
+organic,tablet,Bulgaria,2,0,0,0,0,0.0
+referral,desktop,Bahrain,2,0,0,0,0,0.0
+cpc,tablet,Australia,2,0,0,0,0,0.0
+cpc,mobile,El Salvador,2,0,0,0,0,0.0
+referral,tablet,Hungary,2,0,0,0,0,0.0
+Невідомо,tablet,Lebanon,2,0,0,0,0,0.0
+cpc,tablet,Israel,2,0,0,0,0,0.0
+organic,tablet,Palestine,2,1,0,1,1,101.0
+referral,tablet,Bulgaria,2,0,0,0,0,0.0
+cpc,desktop,Bolivia,2,0,0,0,0,0.0
+organic,tablet,Latvia,2,0,0,0,0,0.0
+referral,mobile,Lebanon,2,0,0,0,0,0.0
+cpc,mobile,Malta,2,0,0,0,0,0.0
+direct,tablet,Norway,2,0,0,0,0,0.0
+direct,tablet,Denmark,2,0,0,0,0,0.0
+cpc,mobile,Georgia,2,0,0,0,0,0.0
+referral,mobile,Oman,2,0,0,0,0,0.0
+cpc,mobile,Bolivia,2,0,0,0,0,0.0
+cpc,desktop,Jamaica,2,0,0,0,0,0.0
+cpc,tablet,Switzerland,2,0,0,0,0,0.0
+Невідомо,mobile,Honduras,2,0,0,0,0,0.0
+cpc,tablet,Peru,2,0,0,0,0,0.0
+referral,tablet,Norway,2,0,0,0,0,0.0
+referral,tablet,Peru,2,0,0,0,0,0.0
+referral,tablet,Croatia,2,0,0,0,0,0.0
+direct,tablet,Slovakia,2,0,0,0,0,0.0
+cpc,desktop,Trinidad & Tobago,2,0,0,0,0,0.0
+organic,tablet,Bolivia,2,0,0,0,0,0.0
+cpc,mobile,Panama,2,0,0,0,0,0.0
+referral,mobile,Bosnia & Herzegovina,2,0,0,0,0,0.0
+organic,tablet,Kenya,2,0,0,0,0,0.0
+cpc,desktop,Tunisia,2,0,0,0,0,0.0
+Невідомо,tablet,Finland,2,0,0,0,0,0.0
+organic,tablet,Chile,2,0,0,0,0,0.0
+cpc,mobile,Iceland,2,0,0,0,0,0.0
+cpc,desktop,Venezuela,2,0,0,0,0,0.0
+cpc,tablet,Philippines,2,1,0,1,1,137.0
+Невідомо,tablet,Hong Kong,2,0,0,0,0,0.0
+cpc,mobile,Myanmar (Burma),2,0,0,0,0,0.0
+referral,tablet,South Africa,2,0,0,0,0,0.0
+referral,mobile,Cyprus,2,0,0,0,0,0.0
+cpc,tablet,(not set),2,0,0,0,0,0.0
+direct,tablet,Ecuador,2,0,0,0,0,0.0
+direct,tablet,Nepal,2,0,0,0,0,0.0
+cpc,mobile,Belarus,2,0,0,0,0,0.0
+organic,tablet,Czechia,2,0,0,0,0,0.0
+cpc,mobile,Albania,2,0,0,0,0,0.0
+cpc,mobile,Kenya,2,0,0,0,0,0.0
+cpc,tablet,Sweden,2,0,0,0,0,0.0
+Невідомо,tablet,Sri Lanka,2,0,0,0,0,0.0
+referral,tablet,Sri Lanka,2,0,0,0,0,0.0
+Невідомо,tablet,Nigeria,2,0,0,0,0,0.0
+Невідомо,tablet,Argentina,2,0,0,0,0,0.0
+organic,tablet,Sri Lanka,2,0,0,0,0,0.0
+organic,tablet,Nigeria,2,0,0,0,0,0.0
+cpc,tablet,Austria,2,0,0,0,0,0.0
+referral,mobile,El Salvador,2,0,0,0,0,0.0
+cpc,mobile,Ghana,2,0,0,0,0,0.0
+organic,tablet,Algeria,2,0,0,0,0,0.0
+organic,tablet,Kuwait,2,0,0,0,0,0.0
+Невідомо,tablet,Norway,2,0,0,0,0,0.0
+cpc,desktop,Georgia,2,0,0,0,0,0.0
+referral,tablet,Ukraine,2,0,0,0,0,0.0
+direct,mobile,Trinidad & Tobago,2,0,0,0,0,0.0
+cpc,mobile,Oman,2,0,0,0,0,0.0
+Невідомо,tablet,Slovakia,2,0,0,0,0,0.0
+organic,tablet,Nepal,2,0,0,0,0,0.0
+organic,tablet,Kazakhstan,2,0,0,0,0,0.0
+cpc,desktop,Honduras,2,0,0,0,0,0.0
+referral,tablet,Switzerland,2,1,0,1,1,32.0
+Невідомо,tablet,Mongolia,2,1,0,1,1,55.0
+cpc,desktop,Lebanon,2,0,0,0,0,0.0
+direct,tablet,Saudi Arabia,2,0,0,0,0,0.0
+direct,tablet,Kenya,2,0,0,0,0,0.0
+referral,tablet,Puerto Rico,2,0,0,0,0,0.0
+cpc,tablet,Malaysia,2,0,0,0,0,0.0
+cpc,mobile,Estonia,2,0,0,0,0,0.0
+cpc,tablet,Poland,2,0,0,0,0,0.0
+cpc,mobile,Puerto Rico,2,0,0,0,0,0.0
+referral,tablet,Pakistan,1,1,0,1,1,55.0
+cpc,tablet,Romania,1,0,0,0,0,0.0
+referral,tablet,Nigeria,1,0,0,0,0,0.0
+organic,tablet,Hungary,1,0,0,0,0,0.0
+cpc,mobile,Lithuania,1,0,0,0,0,0.0
+referral,tablet,Saudi Arabia,1,0,0,0,0,0.0
+organic,tablet,Trinidad & Tobago,1,0,0,0,0,0.0
+direct,tablet,Bulgaria,1,0,0,0,0,0.0
+cpc,tablet,Sri Lanka,1,0,0,0,0,0.0
+Невідомо,tablet,Macao,1,0,0,0,0,0.0
+organic,tablet,Guatemala,1,0,0,0,0,0.0
+direct,tablet,Armenia,1,0,0,0,0,0.0
+cpc,mobile,Bahrain,1,0,0,0,0,0.0
+direct,tablet,Morocco,1,0,0,0,0,0.0
+cpc,tablet,Russia,1,0,0,0,0,0.0
+cpc,desktop,El Salvador,1,0,0,0,0,0.0
+direct,tablet,Myanmar (Burma),1,0,0,0,0,0.0
+organic,tablet,Oman,1,0,0,0,0,0.0
+cpc,mobile,Guatemala,1,0,0,0,0,0.0
+cpc,tablet,Morocco,1,0,0,0,0,0.0
+Невідомо,tablet,Georgia,1,0,0,0,0,0.0
+referral,tablet,Czechia,1,0,0,0,0,0.0
+Невідомо,tablet,Croatia,1,0,0,0,0,0.0
+referral,tablet,Iraq,1,0,0,0,0,0.0
+Невідомо,tablet,Jamaica,1,0,0,0,0,0.0
+referral,tablet,Iceland,1,0,0,0,0,0.0
+organic,tablet,Cyprus,1,0,0,0,0,0.0
+referral,tablet,Guatemala,1,0,0,0,0,0.0
+cpc,tablet,Myanmar (Burma),1,0,0,0,0,0.0
+organic,tablet,North Macedonia,1,0,0,0,0,0.0
+cpc,mobile,Macao,1,1,0,1,1,49.0
+cpc,tablet,Greece,1,1,0,1,1,69.0
+Невідомо,tablet,Iceland,1,0,0,0,0,0.0
+referral,tablet,Jordan,1,0,0,0,0,0.0
+organic,tablet,Uruguay,1,0,0,0,0,0.0
+organic,tablet,Malta,1,0,0,0,0,0.0
+organic,tablet,Jamaica,1,0,0,0,0,0.0
+direct,tablet,Chile,1,0,0,0,0,0.0
+Невідомо,tablet,Panama,1,0,0,0,0,0.0
+direct,tablet,Puerto Rico,1,0,0,0,0,0.0
+referral,tablet,New Zealand,1,0,0,0,0,0.0
+Невідомо,tablet,Palestine,1,0,0,0,0,0.0
+direct,tablet,Uruguay,1,0,0,0,0,0.0
+referral,desktop,Kosovo,1,0,0,0,0,0.0
+direct,tablet,New Zealand,1,0,0,0,0,0.0
+Невідомо,tablet,Cyprus,1,0,0,0,0,0.0
+direct,tablet,Dominican Republic,1,0,0,0,0,0.0
+referral,tablet,Costa Rica,1,0,0,0,0,0.0
+Невідомо,tablet,Chile,1,0,0,0,0,0.0
+referral,tablet,Bolivia,1,0,0,0,0,0.0
+referral,tablet,Macao,1,0,0,0,0,0.0
+referral,tablet,Bangladesh,1,0,0,0,0,0.0
+cpc,tablet,Ireland,1,0,0,0,0,0.0
+Невідомо,tablet,Venezuela,1,0,0,0,0,0.0
+direct,tablet,Jordan,1,0,0,0,0,0.0
+cpc,tablet,Thailand,1,0,0,0,0,0.0
+organic,tablet,Azerbaijan,1,0,0,0,0,0.0
+referral,tablet,Morocco,1,0,0,0,0,0.0
+organic,tablet,Lebanon,1,0,0,0,0,0.0
+Невідомо,tablet,Iraq,1,0,0,0,0,0.0
+cpc,tablet,Belgium,1,0,0,0,0,0.0
+Невідомо,mobile,Malta,1,0,0,0,0,0.0
+Невідомо,tablet,Serbia,1,0,0,0,0,0.0
+Невідомо,tablet,Hungary,1,0,0,0,0,0.0
+direct,tablet,Oman,1,0,0,0,0,0.0
+cpc,desktop,Costa Rica,1,0,0,0,0,0.0
+organic,tablet,South Africa,1,0,0,0,0,0.0
+cpc,tablet,Czechia,1,0,0,0,0,0.0
+direct,tablet,Serbia,1,0,0,0,0,0.0
+referral,mobile,Kosovo,1,0,0,0,0,0.0
+referral,tablet,Qatar,1,0,0,0,0,0.0
+direct,tablet,Bahrain,1,0,0,0,0,0.0
+cpc,desktop,Malta,1,0,0,0,0,0.0
+cpc,tablet,Bangladesh,1,0,0,0,0,0.0
+cpc,tablet,Portugal,1,0,0,0,0,0.0
+cpc,desktop,Uruguay,1,0,0,0,0,0.0
+organic,tablet,Lithuania,1,0,0,0,0,0.0
+direct,tablet,Bolivia,1,0,0,0,0,0.0
+cpc,mobile,Armenia,1,0,0,0,0,0.0
+cpc,desktop,Kosovo,1,0,0,0,0,0.0
+Невідомо,tablet,Slovenia,1,0,0,0,0,0.0
+organic,tablet,Cambodia,1,0,0,0,0,0.0
+cpc,mobile,Dominican Republic,1,0,0,0,0,0.0
+direct,tablet,Slovenia,1,0,0,0,0,0.0
+direct,tablet,Kazakhstan,1,0,0,0,0,0.0
+organic,tablet,Georgia,1,0,0,0,0,0.0
+organic,tablet,Iceland,1,0,0,0,0,0.0
+cpc,mobile,Cyprus,1,0,0,0,0,0.0
+Невідомо,tablet,Ecuador,1,0,0,0,0,0.0
