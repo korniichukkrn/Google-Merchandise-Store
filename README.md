@@ -4,7 +4,7 @@
 
 **Дашборд:** [Looker Studio](ПОСИЛАННЯ_НА_ДАШБОРД) · **Звіт:** [report.pdf](report.pdf)
 
-![Огляд дашборду](images/01_overview.png)
+![Огляд дашборду](images/01_overview.jpg)
 
 ## Головні висновки
 
