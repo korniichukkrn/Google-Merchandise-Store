@@ -2,7 +2,7 @@
 
 Аналіз каналів, воронки, сезонності й покупців інтернет-магазину на публічних даних Google Analytics 4 у BigQuery за листопад 2020 – січень 2021 року.
 
-**Дашборд:** [Looker Studio](ПОСИЛАННЯ_НА_ДАШБОРД) · **Звіт:** [report.pdf](report.pdf)
+**Дашборд:** [Looker Studio][(ПОСИЛАННЯ_НА_ДАШБОРД)](https://datastudio.google.com/reporting/c3c498c4-b2dc-42ce-bafb-65ce591a6d9e) · **Звіт:** [report.pdf](report.pdf)
 
 ![Огляд дашборду](images/01_overview.jpg)
 
